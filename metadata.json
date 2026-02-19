@@ -1,0 +1,7 @@
+{
+  "name": "SoundFlip",
+  "description": "A mobile-first music production app to record sounds, auto-slice transients into drum pads, and sequence loops. Includes real-time effects and project library.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
